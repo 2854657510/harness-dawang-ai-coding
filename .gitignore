@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv/
+.idea/
+.agents/
+.jbeval/
+.tmp_fetch_url_workspace/
+logs/
+data/
+__pycache__/
+*.pyc
+ui/node_modules/
+ui/.tanstack/
+ui/tsconfig.tsbuildinfo
+ui/.output/
